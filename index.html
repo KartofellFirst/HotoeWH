@@ -8,7 +8,7 @@
 <script>
 const up = new URLSearchParams(window.location.search);
 
-document.querySelector('h6').textContent = up.get("accelerator")
+document.querySelector('h6').textContent = up.get("accelerator").replaceAll(' ', '+')
 </script>
 </body>
 </html>
