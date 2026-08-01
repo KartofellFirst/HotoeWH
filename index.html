@@ -1,0 +1,14 @@
+<DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<h1>YOUR ACCELERATOR HERE</h1>
+<h6></h6>    
+<script>
+const up = new URLSearchParams(window.location.search);
+
+document.querySelector('h6').textContent = up.get("accelerator")
+</script>
+</body>
+</html>
